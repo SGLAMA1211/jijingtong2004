@@ -1,0 +1,7 @@
+relation_id,source_id,target_id,relation_type,evidence_status
+R01,V01,V02,schematic_connection,visible_vertical_path
+R02,V02,V03,schematic_connection,visible_vertical_path
+R03,V03,V06,displayed_direction,illustrated_eruption
+R04,V03,V07,displayed_direction,illustrated_airborne_fragments
+R05,V03,V05,displayed_direction,illustrated_surface_flow
+R06,V06,V08,co_illustrated_phenomena,visual_and_text_label
