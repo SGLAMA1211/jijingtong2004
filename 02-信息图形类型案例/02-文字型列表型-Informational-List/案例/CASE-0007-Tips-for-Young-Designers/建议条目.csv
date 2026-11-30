@@ -1,0 +1,30 @@
+item_id,display_number,title_en,body_status,category_id,evidence_status
+T01,1,"Sweat the Details",not_transcribed,C01,visible_title
+T02,2,"Play Nice",not_transcribed,C01,visible_title
+T03,3,"Don't Fear Type",not_transcribed,C01,visible_title
+T04,4,"Define your audience",not_transcribed,C01,visible_title_check_high_resolution
+T05,5,"Be Yourself",not_transcribed,C01,visible_title
+T06,6,"Learn to Say No",not_transcribed,C01,visible_title_check_high_resolution
+T07,7,"Collect and Share Everything",not_transcribed,C01,visible_title
+T08,8,"Be a Design Author",not_transcribed,C01,visible_title
+T09,9,"Build Your Book",not_transcribed,C01,visible_title_check_high_resolution
+T10,10,"Clean Up Your Act",not_transcribed,C01,visible_title_check_high_resolution
+T11,11,"Research and Destroy",not_transcribed,C01,visible_title_check_high_resolution
+T12,12,"Observe Trends (Then Avoid Them)",not_transcribed,C01,visible_title
+T13,13,"Defend Yourself",not_transcribed,C01,visible_title_check_high_resolution
+T14,14,"The Paper Matters",not_transcribed,C01,visible_title
+T15,15,"Content is Still King",not_transcribed,C01,visible_title
+T16,16,"Reject Personal Style",not_transcribed,C01,visible_title_check_high_resolution
+T17,17,"Say No to Spec Work",not_transcribed,C01,visible_title
+T18,18,"Become Indispensable",not_transcribed,C01,visible_title
+T19,19,"Join AIGA",not_transcribed,C01,visible_title
+T20,20,"Build Relationships",not_transcribed,C01,visible_title
+T21,21,"Seek Criticism - Accept Praise",not_transcribed,C01,visible_title_check_high_resolution
+T22,22,"Never Compromise",not_transcribed,C01,visible_title_check_high_resolution
+T23,23,"Know Your History",not_transcribed,C01,visible_title
+T24,24,"Value Your Work",not_transcribed,C01,visible_title
+T25,25,"Make Mistakes",not_transcribed,C01,visible_title
+T26,26,"Keep a Sketchbook",not_transcribed,C01,visible_title
+T27,27,"Remember That Your Mac Is a Tool",not_transcribed,C01,visible_title_check_high_resolution
+T28,28,"Respect the Environment",not_transcribed,C01,visible_title
+T29,29,"Teach Others",not_transcribed,C01,visible_title
