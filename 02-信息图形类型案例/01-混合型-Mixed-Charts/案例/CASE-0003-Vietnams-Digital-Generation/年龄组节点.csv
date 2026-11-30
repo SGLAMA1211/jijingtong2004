@@ -1,0 +1,4 @@
+age_group_id,age_min,age_max,age_color,displayed_percent,displayed_percent_unit,percent_interpretation,status
+A1,16,19,pink,24,percent,central-band label; meaning needs report verification,position-visible-question-unknown
+A2,20,24,light-green,33,percent,central-band label; meaning needs report verification,position-visible-question-unknown
+A3,25,29,bright-green,43,percent,central-band label; meaning needs report verification,position-visible-question-unknown
