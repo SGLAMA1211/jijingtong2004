@@ -23,3 +23,8 @@
 | [CASE-0004｜KG-VG Layered Memory Knowledge Base](./CASE-0004-KG-VG-Layered-Memory-Knowledge-Base/分析.md) | 编年型（处理顺序） | 未存原图 | [分析](./CASE-0004-KG-VG-Layered-Memory-Knowledge-Base/分析.md)、[阶段 CSV](./CASE-0004-KG-VG-Layered-Memory-Knowledge-Base/基础数据集.csv)、[关系 CSV](./CASE-0004-KG-VG-Layered-Memory-Knowledge-Base/阶段关系.csv)、[视觉元素 CSV](./CASE-0004-KG-VG-Layered-Memory-Knowledge-Base/视觉元素.csv)、[字典](./CASE-0004-KG-VG-Layered-Memory-Knowledge-Base/数据字典.md) | 用户上传、作者/转存权利未核实 |
 
 此目录实际归档图片文件的案例仍为 **1** 件；另新增 **1** 件仅含分析及数据转录的案例。图中六层属于概念流程，不证明实际系统已部署。
+
+
+## CASE-0010｜Coffee — The Journey from Plant to Cup
+
+编年型；[分析](./CASE-0010-Coffee-Plant-to-Cup/分析.md)｜[阶段CSV](./CASE-0010-Coffee-Plant-to-Cup/基础数据集.csv)｜[时间CSV](./CASE-0010-Coffee-Plant-to-Cup/时间标注.csv)｜[字典](./CASE-0010-Coffee-Plant-to-Cup/数据字典.md)｜[原图来源](./CASE-0010-Coffee-Plant-to-Cup/原图来源.md)。仅外链，未存原图。
