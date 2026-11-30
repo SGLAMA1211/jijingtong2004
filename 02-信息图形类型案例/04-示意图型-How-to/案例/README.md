@@ -28,4 +28,8 @@
 
 - [CASE-0002｜方圆之间：福建土楼建筑的艺术](./CASE-0002-福建土楼方圆之间/分析.md)｜层级型主归属｜建筑爆炸轴测｜[数据：结构节点](./CASE-0002-福建土楼方圆之间/结构节点.csv) · [信息模块](./CASE-0002-福建土楼方圆之间/信息模块.csv) · [原图来源与版权状态](./CASE-0002-福建土楼方圆之间/原图来源.md)。**未存原图文件，非已归档图像**。
 
-- 当前实际入仓的图像案例：**0**；新增可核验分析记录：**1**（CASE-0002，外链原图）。
+
+
+- [CASE-0009｜Eruption：火山喷发剖面信息图](./CASE-0009-Eruption-Volcano-Cutaway/分析.md)：**层级型**主归属，剖面结构与局部喷发机制示意。附[基础数据集](./CASE-0009-Eruption-Volcano-Cutaway/基础数据集.csv)、[图形关系](./CASE-0009-Eruption-Volcano-Cutaway/图形关系.csv)、[图面模块](./CASE-0009-Eruption-Volcano-Cutaway/图面模块.csv)、[数据字典](./CASE-0009-Eruption-Volcano-Cutaway/数据字典.md)及[来源说明](./CASE-0009-Eruption-Volcano-Cutaway/原图来源.md)。仅归档分析与文字转录，未存原图文件。
+
+- 本目录已建可核验分析案例：**2**（CASE-0002、CASE-0009）；本目录实际保存原图文件：**0**。
