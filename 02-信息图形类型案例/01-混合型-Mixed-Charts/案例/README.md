@@ -31,3 +31,6 @@
 
 
 - [CASE-0005｜LET’S EXPRESS：依恋模式与心理压力](./CASE-0005-LET-S-EXPRESS-Attachment-Patterns/分析.md)：编目型主归属，中央径向多环类型图＋理论解释及局部时间图。附[可见类别](./CASE-0005-LET-S-EXPRESS-Attachment-Patterns/可见类别.csv)、[信息模块](./CASE-0005-LET-S-EXPRESS-Attachment-Patterns/信息模块.csv)、[可见年份](./CASE-0005-LET-S-EXPRESS-Attachment-Patterns/可见年份.csv)、[数据字典](./CASE-0005-LET-S-EXPRESS-Attachment-Patterns/数据字典.md)及[来源状态](./CASE-0005-LET-S-EXPRESS-Attachment-Patterns/原图来源.md)。未存原图文件。
+
+
+- [CASE-0006｜休闲垂钓——信息可视化设计](./CASE-0006-休闲垂钓信息可视化设计/分析.md)：编目型主归属、混合型表现，以连续场景插画统合饼图、折线、柱图、器材图标及中国地点地图。附[信息模块](./CASE-0006-休闲垂钓信息可视化设计/信息模块.csv)、[视觉对象](./CASE-0006-休闲垂钓信息可视化设计/视觉对象.csv)、[数据字典](./CASE-0006-休闲垂钓信息可视化设计/数据字典.md)和[来源状态](./CASE-0006-休闲垂钓信息可视化设计/原图来源.md)。未存原图文件，地图地名/具体统计值尚待高清核验。
