@@ -14,3 +14,12 @@
 - [统一案例分析模板](../../案例分析模板.md)
 - [全库案例索引](../../案例索引.md)
 - [知识回写规范 V3](../../案例录入与知识回写规范.md)
+
+
+## 新增图面分析案例
+
+| 案例 | 主归属 | 原图 | 文档与数据 | 来源状态 |
+|---|---|---|---|---|
+| [CASE-0004｜KG-VG Layered Memory Knowledge Base](./CASE-0004-KG-VG-Layered-Memory-Knowledge-Base/分析.md) | 编年型（处理顺序） | 未存原图 | [分析](./CASE-0004-KG-VG-Layered-Memory-Knowledge-Base/分析.md)、[阶段 CSV](./CASE-0004-KG-VG-Layered-Memory-Knowledge-Base/基础数据集.csv)、[关系 CSV](./CASE-0004-KG-VG-Layered-Memory-Knowledge-Base/阶段关系.csv)、[视觉元素 CSV](./CASE-0004-KG-VG-Layered-Memory-Knowledge-Base/视觉元素.csv)、[字典](./CASE-0004-KG-VG-Layered-Memory-Knowledge-Base/数据字典.md) | 用户上传、作者/转存权利未核实 |
+
+此目录实际归档图片文件的案例仍为 **1** 件；另新增 **1** 件仅含分析及数据转录的案例。图中六层属于概念流程，不证明实际系统已部署。
