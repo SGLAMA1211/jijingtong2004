@@ -1,0 +1,7 @@
+edge_id,source_stage,target_stage,relation_kind,source_basis,certainty
+E01,S01,S02,main_sequence,visible_order_01_to_02,diagram_supported
+E02,S02,S03,main_sequence,visible_order_02_to_03,diagram_supported
+E03,S03,S04,main_sequence,visible_order_03_to_04,diagram_supported
+E04,S04,S05,main_sequence,visible_order_04_to_05,diagram_supported
+E05,S05,S06,main_sequence,visible_order_05_to_06,diagram_supported
+E06,S06,,conceptual_feedback,agent_text_and_continuous_learning_loop_target_unspecified,diagram_supported_target_unknown
