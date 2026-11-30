@@ -28,3 +28,8 @@
 ## CASE-0010｜Coffee — The Journey from Plant to Cup
 
 编年型；[分析](./CASE-0010-Coffee-Plant-to-Cup/分析.md)｜[阶段CSV](./CASE-0010-Coffee-Plant-to-Cup/基础数据集.csv)｜[时间CSV](./CASE-0010-Coffee-Plant-to-Cup/时间标注.csv)｜[字典](./CASE-0010-Coffee-Plant-to-Cup/数据字典.md)｜[原图来源](./CASE-0010-Coffee-Plant-to-Cup/原图来源.md)。仅外链，未存原图。
+
+
+## 2026-11-30｜CASE-0011 水循环
+
+- [The water cycle](./CASE-0011-The-Water-Cycle/分析.md)：编年型唯一主归属，流程图型主表现。以景观剖面承载循环网络，区分主路径、分支与回流；编号是标注键而非唯一时序，箭头与场景面积不代表流量。附过程节点、关系、可见数值 CSV 与数据字典；官方来源已定位，未转存原图。
