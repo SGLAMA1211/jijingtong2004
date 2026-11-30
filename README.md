@@ -61,3 +61,7 @@
 ## 2026-11-30｜新增案例：福建土楼建筑构造信息图
 
 - [CASE-0002｜方圆之间：福建土楼建筑的艺术](./02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0002-福建土楼方圆之间/分析.md)：**层级型（结构层级）**主归属，**示意图型 How-to** 主表现形式；以中央建筑爆炸轴测图揭示整体—部分关系，辅以历史、平面、剖面、地域和材料说明。配有可核验字段的结构节点及信息模块 CSV；细小数值和作者来源未臆测，原图仍以来源链接引用。
+
+## 2026-11-30｜新增案例：Vietnam’s Digital Generation
+
+- [CASE-0003｜Vietnam’s Digital Generation](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0003-Vietnams-Digital-Generation/分析.md)：**编目型**唯一主归属、**混合型 Mixed Charts** 主要表现标签。中心桑基式多流线用于对应年龄组、视频平台和游戏类型；另有观点影响、社交媒体限制和游戏设备百分比。配套[可见指标 CSV](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0003-Vietnams-Digital-Generation/可见指标.csv)、[年龄组节点 CSV](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0003-Vietnams-Digital-Generation/年龄组节点.csv)及[连线证据边界](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0003-Vietnams-Digital-Generation/连接关系说明.md)；未获得源数据，不能按流线宽度推算人数；未核实再发布授权，未存原图。
