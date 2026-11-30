@@ -23,4 +23,9 @@
 - [全库案例索引](../../案例索引.md)
 - [知识回写规范](../../案例录入与知识回写规范.md)
 - PDF 标签来源：第 70 页
-- 当前实际入仓的图像案例：**0**
+
+## 实际案例
+
+- [CASE-0008｜Graphic Design History — Board Game](./CASE-0008-Graphic-Design-History-Board-Game/分析.md)：**编年型**主归属、**时间轴型 Timeline** 表现；S形桌游轨道串联六个标示时期与设计作品图像。已建立[时期节点.csv](./CASE-0008-Graphic-Design-History-Board-Game/时期节点.csv)、[视觉模块.csv](./CASE-0008-Graphic-Design-History-Board-Game/视觉模块.csv)、[数据字典.md](./CASE-0008-Graphic-Design-History-Board-Game/数据字典.md)及[原图来源.md](./CASE-0008-Graphic-Design-History-Board-Game/原图来源.md)。作者与再发布许可未核实，未保存原图文件。
+
+- 当前实际入仓的独立图像文件：**0**；已入仓的可核验分析案例：**1**。
