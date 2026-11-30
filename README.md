@@ -73,3 +73,7 @@
 ## 2026-11-30｜新增案例：LET’S EXPRESS — Attachment Patterns and Psychological Stress
 
 - [CASE-0005｜LET’S EXPRESS：依恋模式与心理压力](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0005-LET-S-EXPRESS-Attachment-Patterns/分析.md)：**编目型（类别与心理特征对应）**唯一基础主归属，**混合型 Mixed Charts** 主要表现形式。中心为 A/C、A1–2、A3–4、A5–6、A7–8 等类别的同心放射式关联示意；辅以理论文字、六边形模块、历史时间线及局部小图。已归档[可见类别 CSV](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0005-LET-S-EXPRESS-Attachment-Patterns/可见类别.csv)、[信息模块 CSV](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0005-LET-S-EXPRESS-Attachment-Patterns/信息模块.csv)、[可见年份 CSV](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0005-LET-S-EXPRESS-Attachment-Patterns/可见年份.csv)与[数据字典](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0005-LET-S-EXPRESS-Attachment-Patterns/数据字典.md)。未获得原始科研数据，不能从扇区面积推算人群比例或因果效应；版权未核验，未上传原图文件。
+
+## 2026-11-30｜新增案例：休闲垂钓——信息可视化设计
+
+- [CASE-0006｜休闲垂钓](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0006-休闲垂钓信息可视化设计/分析.md)：**编目型**唯一主归属、**混合型 Mixed Charts** 主要表现。以中央四个编号的蓝白休闲垂钓插画为视觉主轴，外围结合人群构成饼图、趋势折线和柱图、钓具与安全图标、底部中国钓鱼地点地图和线结步骤图。配有[信息模块 CSV](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0006-休闲垂钓信息可视化设计/信息模块.csv)、[视觉对象 CSV](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0006-休闲垂钓信息可视化设计/视觉对象.csv)、[数据字典](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0006-休闲垂钓信息可视化设计/数据字典.md)；地图/数值文字过小不作虚假转录。版权未核实，未上传原图文件。
