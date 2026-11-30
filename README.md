@@ -65,3 +65,7 @@
 ## 2026-11-30｜新增案例：Vietnam’s Digital Generation
 
 - [CASE-0003｜Vietnam’s Digital Generation](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0003-Vietnams-Digital-Generation/分析.md)：**编目型**唯一主归属、**混合型 Mixed Charts** 主要表现标签。中心桑基式多流线用于对应年龄组、视频平台和游戏类型；另有观点影响、社交媒体限制和游戏设备百分比。配套[可见指标 CSV](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0003-Vietnams-Digital-Generation/可见指标.csv)、[年龄组节点 CSV](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0003-Vietnams-Digital-Generation/年龄组节点.csv)及[连线证据边界](./02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0003-Vietnams-Digital-Generation/连接关系说明.md)；未获得源数据，不能按流线宽度推算人数；未核实再发布授权，未存原图。
+
+## 2026-11-30｜新增案例：KG-VG Layered Memory Knowledge Base
+
+- [CASE-0004｜个人分层记忆知识库](./02-信息图形类型案例/05-流程图型-Process/案例/CASE-0004-KG-VG-Layered-Memory-Knowledge-Base/分析.md)：**编年型（顺序性处理流程）**主归属，**流程图型 Process** 主表现；01 原材流 → 02 向量检索 → 03 记忆卡片 → 04 知识图谱 → 05 洞察与策略 → 06 AIOS Agent，外侧标出 Continuous Learning Loop。配有[六层阶段 CSV](./02-信息图形类型案例/05-流程图型-Process/案例/CASE-0004-KG-VG-Layered-Memory-Knowledge-Base/基础数据集.csv)、[阶段关系 CSV](./02-信息图形类型案例/05-流程图型-Process/案例/CASE-0004-KG-VG-Layered-Memory-Knowledge-Base/阶段关系.csv)、[视觉元素 CSV](./02-信息图形类型案例/05-流程图型-Process/案例/CASE-0004-KG-VG-Layered-Memory-Knowledge-Base/视觉元素.csv)与[数据字典](./02-信息图形类型案例/05-流程图型-Process/案例/CASE-0004-KG-VG-Layered-Memory-Knowledge-Base/数据字典.md)；仅是图面可见概念架构，不推定真实部署与测量数值。作品图片再发布权未核实，仓库未存原图。
