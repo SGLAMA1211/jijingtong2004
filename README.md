@@ -81,3 +81,7 @@
 ## 2026-11-30｜新增文字型／列表型案例：tips for young designers
 
 - [CASE-0007｜tips for young designers](./02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0007-Tips-for-Young-Designers/分析.md)：**编目型**唯一基础主归属，**文字型／列表型 Informational / List** 主要表现形式。29条并列设计建议通过右侧双栏小标题与说明文字组织；左侧青绿色巨型“29”和暗蓝数字底纹提供数量视觉锚点。已记录[建议条目 CSV](./02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0007-Tips-for-Young-Designers/建议条目.csv)、[版式元素 CSV](./02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0007-Tips-for-Young-Designers/版式元素.csv)和[数据字典](./02-信息图形类型案例/02-文字型列表型-Informational-List/案例/CASE-0007-Tips-for-Young-Designers/数据字典.md)。编号是检索键而非时间/优先级/统计数值；正文及来源版权未完全核验，未存原图。
+
+## 2026-11-30｜新增案例：Graphic Design History — Board Game
+
+- [CASE-0008｜Graphic Design History：S形桌游时间轴](./02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-0008-Graphic-Design-History-Board-Game/分析.md)：**编年型**主归属，**时间轴型 Timeline** 主要表现形式。用S形折返宽色带串起平面设计史时期标签与作品缩略图；图面可辨六个时期标记：1880、1903、1919、1935、1961、1986。附[时期节点.csv](./02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-0008-Graphic-Design-History-Board-Game/时期节点.csv)、[视觉模块.csv](./02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-0008-Graphic-Design-History-Board-Game/视觉模块.csv)及[数据字典](./02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-0008-Graphic-Design-History-Board-Game/数据字典.md)。区间画面长度不被视为精确年份标尺；原作作者与重发布权未核验，仓库未存原图。
