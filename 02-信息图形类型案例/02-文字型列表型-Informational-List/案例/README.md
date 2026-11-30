@@ -23,4 +23,9 @@
 - [全库案例索引](../../案例索引.md)
 - [知识回写规范](../../案例录入与知识回写规范.md)
 - PDF 标签来源：第 69 页
-- 当前实际入仓的图像案例：**0**
+
+## 已观察案例
+
+- [CASE-0007｜tips for young designers](./CASE-0007-Tips-for-Young-Designers/分析.md)：编目型主归属，29条设计建议的双栏文字清单，青绿巨型“29”＋深蓝数字纹理。附[29条标题数据](./CASE-0007-Tips-for-Young-Designers/建议条目.csv)、[版式元素](./CASE-0007-Tips-for-Young-Designers/版式元素.csv)、[数据字典](./CASE-0007-Tips-for-Young-Designers/数据字典.md)及[来源状态](./CASE-0007-Tips-for-Young-Designers/原图来源.md)。**尚未存原图文件**，完整微小段落待高清复核。
+
+- 当前实际入仓的图像文件案例：**0**；新增可核验的图面分析案例：**1**。
