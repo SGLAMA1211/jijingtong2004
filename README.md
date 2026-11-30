@@ -89,3 +89,8 @@
 ## 2026-11-30｜新增案例：Eruption 火山喷发剖面信息图
 
 - [CASE-0009｜Eruption 火山喷发剖面](./02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0009-Eruption-Volcano-Cutaway/分析.md)：**层级型（结构组成）**主归属，**示意图型 How-to／Cutaway** 主要表现形式。采用火山纵向剖面同时展现岩浆房、通道、火山口与地表熔岩/灰云等现象。附[基础数据集 CSV](./02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0009-Eruption-Volcano-Cutaway/基础数据集.csv)、[图形关系 CSV](./02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0009-Eruption-Volcano-Cutaway/图形关系.csv)、[图面模块 CSV](./02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0009-Eruption-Volcano-Cutaway/图面模块.csv)与[数据字典](./02-信息图形类型案例/04-示意图型-How-to/案例/CASE-0009-Eruption-Volcano-Cutaway/数据字典.md)。现象流向为辅助过程，不是定量物理模拟；作者和再发布授权未核实，未存原图。
+
+
+## 2026-11-30｜新增案例：Coffee — The Journey from Plant to Cup
+
+- [CASE-0010｜咖啡制作流程](./02-信息图形类型案例/05-流程图型-Process/案例/CASE-0010-Coffee-Plant-to-Cup/分析.md)：编年型唯一主归属，流程图型主表现；十个工序与非等比例时间轴双轨并行。附阶段及时间标注 CSV、数据字典、原图外链。未存原图。
