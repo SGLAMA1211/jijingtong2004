@@ -1,0 +1,9 @@
+node_id,parent_id,label,relation_type,visual_evidence,confidence
+T,,福建土楼建筑主题,root,海报纵排主题标题,高
+W,T,中央土楼整体示意,illustrates,中央巨幅同心圆状建筑透视,高
+S,W,分解的建筑结构圈层,part_of,中央爆炸轴测多层环形构件,高
+P,T,建筑平面与剖面专题,explains,顶部建筑平面图及右侧墙体剖面,高
+H,T,历史发展专题,explains,左侧历史发展模块,高
+C,T,建筑过程专题,explains,右侧建筑过程分阶段小图,高
+M,T,建筑材料专题,explains,底部建筑材料图标,高
+G,T,地区分布专题,explains,右上方红色区域轮廓图,高
