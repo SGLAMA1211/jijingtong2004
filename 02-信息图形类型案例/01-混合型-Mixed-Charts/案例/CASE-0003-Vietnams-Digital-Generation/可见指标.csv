@@ -1,0 +1,17 @@
+metric_id,section,question_context,category,value,unit,population,time_scope,verification_status,evidence
+I01,Perspective Influencers,Which three factors have influenced your opinions today the most?,My Job,43,percent,16-29 online research respondents,August 2021,visible-transcription,top-right circle
+I02,Perspective Influencers,Which three factors have influenced your opinions today the most?,My parents,40,percent,16-29 online research respondents,August 2021,visible-transcription,top-right circle
+I03,Perspective Influencers,Which three factors have influenced your opinions today the most?,Close friend,21,percent,16-29 online research respondents,August 2021,visible-transcription,top-right circle
+I04,Perspective Influencers,Which three factors have influenced your opinions today the most?,Social media content,22,percent,16-29 online research respondents,August 2021,visible-transcription,top-right circle
+I05,Perspective Influencers,Which three factors have influenced your opinions today the most?,Social media friends,21,percent,16-29 online research respondents,August 2021,visible-transcription,top-right circle
+I06,Perspective Influencers,Which three factors have influenced your opinions today the most?,Personal income,41,percent,16-29 online research respondents,August 2021,visible-transcription,second row circles
+I07,Perspective Influencers,Which three factors have influenced your opinions today the most?,Education level,37,percent,16-29 online research respondents,August 2021,visible-transcription,second row circles
+I08,Perspective Influencers,Which three factors have influenced your opinions today the most?,Family's income level,32,percent,16-29 online research respondents,August 2021,visible-transcription,second row circles
+I09,Perspective Influencers,Which three factors have influenced your opinions today the most?,Global news contents,15,percent,16-29 online research respondents,August 2021,visible-transcription,second row circles
+I10,Perspective Influencers,Which three factors have influenced your opinions today the most?,Local news content,14,percent,16-29 online research respondents,August 2021,visible-transcription,second row circles
+S01,Constraint of Social Media,Constraint of social media,Has too much fake news,71,percent,16-29 online research respondents,August 2021,visible-transcription,left middle columns
+S02,Constraint of Social Media,Constraint of social media,Posts do not reflect other's real life,57,percent,16-29 online research respondents,August 2021,visible-transcription,left middle columns
+S03,Constraint of Social Media,Constraint of social media,Makes me less connected to my friends,42,percent,16-29 online research respondents,August 2021,visible-transcription,left middle columns
+G01,Game Platforms,In past 1 month,Mobile games,49,percent,16-29 online research respondents,past 1 month,visible-transcription,left lower text
+G02,Game Platforms,In past 1 month,PC/Console games,30,percent,16-29 online research respondents,past 1 month,visible-transcription,left lower text
+G03,Game Platforms,In past 1 month,Web/Social platform games,27,percent,16-29 online research respondents,past 1 month,visible-transcription,left lower text
