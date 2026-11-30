@@ -23,4 +23,8 @@
 - [全库案例索引](../../案例索引.md)
 - [知识回写规范](../../案例录入与知识回写规范.md)
 - PDF 标签来源：第 68 页
-- 当前实际入仓的图像案例：**0**
+
+## 实际案例
+
+- [CASE-0003｜Vietnam’s Digital Generation](./CASE-0003-Vietnams-Digital-Generation/分析.md)：编目型主归属，桑基式流线与百分比混合。附[可见指标](./CASE-0003-Vietnams-Digital-Generation/可见指标.csv)、[年龄组节点](./CASE-0003-Vietnams-Digital-Generation/年龄组节点.csv)、[关系证据说明](./CASE-0003-Vietnams-Digital-Generation/连接关系说明.md)及[来源状态](./CASE-0003-Vietnams-Digital-Generation/原图来源.md)。
+- **入仓原图文件：0；新增有证据界限的分析案例：1。**
