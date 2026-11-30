@@ -28,3 +28,6 @@
 
 - [CASE-0003｜Vietnam’s Digital Generation](./CASE-0003-Vietnams-Digital-Generation/分析.md)：编目型主归属，桑基式流线与百分比混合。附[可见指标](./CASE-0003-Vietnams-Digital-Generation/可见指标.csv)、[年龄组节点](./CASE-0003-Vietnams-Digital-Generation/年龄组节点.csv)、[关系证据说明](./CASE-0003-Vietnams-Digital-Generation/连接关系说明.md)及[来源状态](./CASE-0003-Vietnams-Digital-Generation/原图来源.md)。
 - **入仓原图文件：0；新增有证据界限的分析案例：1。**
+
+
+- [CASE-0005｜LET’S EXPRESS：依恋模式与心理压力](./CASE-0005-LET-S-EXPRESS-Attachment-Patterns/分析.md)：编目型主归属，中央径向多环类型图＋理论解释及局部时间图。附[可见类别](./CASE-0005-LET-S-EXPRESS-Attachment-Patterns/可见类别.csv)、[信息模块](./CASE-0005-LET-S-EXPRESS-Attachment-Patterns/信息模块.csv)、[可见年份](./CASE-0005-LET-S-EXPRESS-Attachment-Patterns/可见年份.csv)、[数据字典](./CASE-0005-LET-S-EXPRESS-Attachment-Patterns/数据字典.md)及[来源状态](./CASE-0005-LET-S-EXPRESS-Attachment-Patterns/原图来源.md)。未存原图文件。
