@@ -1,0 +1,16 @@
+食材ID,名称,分类,章节,成熟周期年,数量或规模,单位,文本功效或用途,证据级别,来源URL,备注
+F001,三千年蟠桃,仙果,5,3000,1200,株,成仙了道体健身轻,A,https://zh.wikisource.org/zh-hans/西遊記/第005回,成熟周期不是延寿量
+F002,六千年蟠桃,仙果,5,6000,1200,株,霞举飞升长生不老,A,https://zh.wikisource.org/zh-hans/西遊記/第005回,成熟周期不是延寿量
+F003,九千年蟠桃,仙果,5,9000,1200,株,与天地齐寿,A,https://zh.wikisource.org/zh-hans/西遊記/第005回,非具体年数
+F004,人参果（草还丹）,仙果,24/26,9000,30,枚/轮,闻一次活360岁食一枚活47000年,A,https://zh.wikisource.org/zh-hans/西遊記/第024回,短头一万年为概称
+F005,金丹,仙丹,5,,5,葫芦,太上老君所炼仙丹,A,https://zh.wikisource.org/zh-hans/西遊記/第005回,不能推算丹丸数量
+F006,仙酒,仙饮,5,,,未载,仙家饮用以及悟空的长生说法,C,https://zh.wikisource.org/zh-hans/西遊記/第005回,不计作验证过的延寿功效
+F007,火枣（寿星所赠之枣）,仙果,79,,3,枚,国王食后病退后得长生,A,https://zh.wikisource.org/zh-hans/西遊記/第079回,火枣称谓来自八戒的话
+F008,交梨,仙果,7,,,未载,仙家献礼待核详细数量,P,https://zh.wikisource.org/zh-hans/西遊記/第007回,尚未核对第7回全文
+F009,紫芝,仙草,7,,,未载,仙家祝寿献礼,P,https://zh.wikisource.org/zh-hans/西遊記/第007回,非明确长生效用
+F010,瑶草,仙草,7,,,未载,仙家祝寿献礼,P,https://zh.wikisource.org/zh-hans/西遊記/第007回,非明确长生效用
+F011,碧藕,仙家食品,7,,,未载,仙家祝寿献礼,P,https://zh.wikisource.org/zh-hans/西遊記/第007回,非明确长生效用
+F012,九转还魂丹,救治丹药,39,,,未载,起死回生相关情节,P,https://zh.wikisource.org/zh-hans/西遊記/第039回,待复核丹药数量及细节
+F013,杨柳甘露,灵液,26,,,未载,复活人参果树,A,https://zh.wikisource.org/zh-hans/西遊記/第026回,不是食用延寿的证据
+F014,唐僧肉,禁忌传闻,27等,,,未载,妖怪流传长生说法,P,https://zh.wikisource.org/zh-hans/西遊記/第027回,没有已验证食用实例
+F015,黄精,普通宴食,79,,,未载,比丘国素宴菜肴,A,https://zh.wikisource.org/zh-hans/西遊記/第079回,不等于长生食材
