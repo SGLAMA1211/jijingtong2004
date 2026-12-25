@@ -1,0 +1,8 @@
+事件序号,阶段,事件,变化枚数,阶段后树上枚数,累计已食枚数,暂时落地枚数,章节,证据级别,来源
+1,成熟,成熟一轮,0,30,0,0,24,A,https://zh.wikisource.org/zh-hans/西遊記/第024回
+2,开园,大众分食,-2,28,2,0,24,A,https://zh.wikisource.org/zh-hans/西遊記/第024回
+3,招待唐僧,唐僧拒食清风明月各食一枚,-2,26,4,0,24,A,https://zh.wikisource.org/zh-hans/西遊記/第024回
+4,悟空初次摘果,一枚遇土而入,-1,25,4,1,24,A,https://zh.wikisource.org/zh-hans/西遊記/第024回
+5,师徒偷食,悟空八戒沙僧各一枚,-3,22,7,1,24,A,https://zh.wikisource.org/zh-hans/西遊記/第024回
+6,甘露救树,落地一枚恢复,+1,23,7,0,26,A,https://zh.wikisource.org/zh-hans/西遊記/第026回
+7,人参果宴,采摘10枚并全部分食,-10,13,17,0,26,A,https://zh.wikisource.org/zh-hans/西遊記/第026回
