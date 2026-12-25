@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="900" viewBox="0 0 1100 900">
+<rect x="0" y="0" width="1100" height="900" rx="4" fill="#F4ECD9" stroke="none"/>
+<rect x="36" y="36" width="1028" height="828" rx="12" fill="none" stroke="#B79550"/>
+<text x="76" y="105" font-family="Noto Sans CJK SC" font-size="27" font-weight="400" fill="#657476" text-anchor="start">阶段06 · 分项视觉试片（未冻结）</text>
+<text x="80" y="210" font-family="Noto Serif CJK SC" font-size="80" font-weight="700" fill="#283B3B" text-anchor="start">一 口 千 年</text>
+<text x="84" y="252" font-family="Noto Sans CJK SC" font-size="24" font-weight="400" fill="#657476" text-anchor="start">古籍图鉴 × 东方仙果 × 精确统计</text>
+<path d="M160 645 Q224 514 235 371 M232 521 Q306 463 340 484" fill="none" stroke="#617B67" stroke-width="14" stroke-linecap="round"/>
+<ellipse cx="175" cy="556" rx="31" ry="74" transform="rotate(-27 175 556)" fill="#617B67"/>
+<ellipse cx="225" cy="481" rx="32" ry="66" transform="rotate(42 225 481)" fill="#617B67"/>
+<ellipse cx="290" cy="492" rx="34" ry="70" transform="rotate(-39 290 492)" fill="#617B67"/>
+<path d="M220 360 C156 294 133 424 185 455 C219 488 280 463 282 409 C282 377 254 343 220 360Z" fill="#B65C45" stroke="#283B3B" stroke-width="4"/>
+<path d="M216 365 Q211 340 226 322" fill="none" stroke="#617B67" stroke-width="8"/>
+<path d="M229 329 Q255 295 281 313 Q254 341 229 329Z" fill="#617B67"/>
+<path d="M347 497 C319 458 292 543 326 559 C371 592 407 551 391 515 Q370 479 347 497Z" fill="#B65C45" stroke="#283B3B" stroke-width="3"/>
+<text x="103" y="734" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#283B3B" text-anchor="start">仙果图符草案：统一细描边、低饱和平涂</text>
+<rect x="580" y="316" width="445" height="400" rx="12" fill="#fff9eb" stroke="#D8C7A4"/>
+<text x="610" y="370" font-family="Noto Sans CJK SC" font-size="27" font-weight="700" fill="#283B3B" text-anchor="start">拟定数据视觉编码</text>
+<text x="614" y="429" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#283B3B" text-anchor="start">3000年</text>
+<rect x="748" y="407" width="226" height="25" rx="0" fill="#efe6d5" stroke="none"/>
+<rect x="748" y="407" width="75.33" height="25" rx="0" fill="#B79550" stroke="none"/>
+<text x="614" y="511" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#283B3B" text-anchor="start">6000年</text>
+<rect x="748" y="489" width="226" height="25" rx="0" fill="#efe6d5" stroke="none"/>
+<rect x="748" y="489" width="150.66" height="25" rx="0" fill="#B65C45" stroke="none"/>
+<text x="614" y="593" font-family="Noto Sans CJK SC" font-size="22" font-weight="400" fill="#283B3B" text-anchor="start">9000年</text>
+<rect x="748" y="571" width="226" height="25" rx="0" fill="#efe6d5" stroke="none"/>
+<rect x="748" y="571" width="226" height="25" rx="0" fill="#617B67" stroke="none"/>
+<text x="608" y="682" font-family="Noto Sans CJK SC" font-size="20" font-weight="400" fill="#657476" text-anchor="start">年限 = 长度；分类 = 色相</text>
+<text x="80" y="805" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#283B3B" text-anchor="start">拟用色</text>
+<rect x="205" y="779" width="52" height="34" rx="2" fill="#F4ECD9" stroke="#bbb"/>
+<text x="268" y="805" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#283B3B" text-anchor="start">纸本</text>
+<rect x="371" y="779" width="52" height="34" rx="2" fill="#283B3B" stroke="#bbb"/>
+<text x="434" y="805" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#283B3B" text-anchor="start">墨青</text>
+<rect x="537" y="779" width="52" height="34" rx="2" fill="#B65C45" stroke="#bbb"/>
+<text x="600" y="805" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#283B3B" text-anchor="start">丹砂</text>
+<rect x="703" y="779" width="52" height="34" rx="2" fill="#B79550" stroke="#bbb"/>
+<text x="766" y="805" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#283B3B" text-anchor="start">鎏金</text>
+<rect x="869" y="779" width="52" height="34" rx="2" fill="#617B67" stroke="#bbb"/>
+<text x="932" y="805" font-family="Noto Sans CJK SC" font-size="17" font-weight="400" fill="#283B3B" text-anchor="start">青绿</text>
+<text x="80" y="854" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#657476" text-anchor="start">仅为独立风格试验；须经人工门禁1后才能冻结并装配整图。</text>
+</svg>
