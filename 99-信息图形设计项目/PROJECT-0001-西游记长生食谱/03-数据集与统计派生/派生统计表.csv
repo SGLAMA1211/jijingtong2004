@@ -1,0 +1,16 @@
+metric_id,entity_id,metric,value,unit,formula,parent_fact_ids,data_layer,source_chapters,remark
+D001,peach_all,total_trees,3600,株,1200+1200+1200,A001/A002/A003,L2,5,三类桃树各1200株
+D002,peach_small,tree_share,33.3333,%,1200/3600*100,A001/D001,L2,5,非果实产量占比
+D003,peach_medium,tree_share,33.3333,%,1200/3600*100,A002/D001,L2,5,非果实产量占比
+D004,peach_large,tree_share,33.3333,%,1200/3600*100,A003/D001,L2,5,非果实产量占比
+D005,ginseng,full_cycle,9000,年,3000+3000+3000,A007/A008/A009,L2,24,原著另有短头一万年概称
+D006,ginseng,consumed_before_restoration,7,枚,2+2+3,A013/A014/A016,L2,24,暂时落地1枚不计食用
+D007,ginseng,tree_count_before_restoration,22,枚,30-2-2-1-3,A010/A013/A014/A015/A016,L2,24,树上果数
+D008,ginseng,tree_count_after_restoration,23,枚,22+1,D007/A015,L2,26,一枚落地果复原
+D009,ginseng,banquet_total,10,枚,1+3+4+1+1,A019/A020/A021/A022/A023,L2,26,人物分配合计
+D010,ginseng,remaining_after_banquet,13,枚,23-10,A017/A018,L2,26,树上现存
+D011,ginseng,total_consumed,17,枚,7+10,D006/A018,L2,24/26,累计已食
+D012,ginseng,consumed_share,56.6667,%,17/30*100,D011/A010,L2,24/26,分母30枚
+D013,ginseng,remaining_share,43.3333,%,13/30*100,D010/A010,L2,24/26,分母30枚
+D014,ginseng,temporary_lost_share,3.3333,%,1/30*100,A015/A010,L2,24,阶段状态不等于永久损失
+D015,ginseng,cycle_allocation_per_fruit,300,年每枚,9000/30,D005/A010,L2,24,仅是周期的算术平均分摊非逐枚成熟
