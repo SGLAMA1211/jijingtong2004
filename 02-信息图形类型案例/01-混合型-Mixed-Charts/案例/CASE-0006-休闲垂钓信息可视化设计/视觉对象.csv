@@ -1,0 +1,17 @@
+object_id,module_id,object_name,visual_encoding,position,interpretation,evidence_status
+V01,M10,人物垂钓场景,blue_monochrome_illustration,central_upper,theme_scene,visible
+V02,M10,帐篷,blue_monochrome_illustration,central,leisure_environment,visible
+V03,M10,鱼和渔获,blue_monochrome_illustration,central_lower,theme_scene,visible
+V04,M10,编号1,numbered_circle,upper_center,local_reading_marker,visible
+V05,M10,编号2,numbered_circle,upper_middle,local_reading_marker,visible
+V06,M10,编号3,numbered_circle,mid_right,local_reading_marker,visible
+V07,M10,编号4,numbered_circle,lower_center,local_reading_marker,visible
+V08,M04,占比圆图,pie_chart,upper_left,composition_chart,data_labels_unreadable
+V09,M05,趋势折线,line_chart,left_middle,trend_chart,axis_values_unreadable
+V10,M06,数量柱图,vertical_bars,left_middle_lower,comparison_chart,axis_values_unreadable
+V11,M08,钓具圆框图标,circular_line_icons,right_upper,categorical_identification,individual_text_mostly_unreadable
+V12,M09,动作或准备图标,circular_line_icons,right_middle,category_and_guidance,individual_text_mostly_unreadable
+V13,M11,中国区域轮廓,blue_map_area,bottom_left,geographic_reference,visible
+V14,M11,地图地点标记,blue_location_dots,bottom_left,geographic_anchor,coordinates_unverified
+V15,M11,外置地点照片小圆,photo_circles_with_leader_lines,bottom_left,links_photo_to_map_anchor,location_names_unverified
+V16,M12,钓线连接示意,blue_circular_diagram_series,bottom_right,technical_method,step_labels_unverified

@@ -1,0 +1,11 @@
+module_id,visual_element,layout_position,role,quantitative_mapping,verification_status
+V01,GRAPHIC DESIGN HISTORY title,upper_left,overall_subject,none,visible
+V02,BOARD GAME subtitle,upper_left,game_style_concept,none,visible
+V03,START arrow on first blue period block,top_left,reading_direction,chronological_direction_only,visible
+V04,continuous S-shaped colored track,whole_canvas,temporal_path,not_proven_proportional_to_time,visible
+V05,dark blue period blocks,along_track,era_anchors_and_years,years_as_labels,visible
+V06,light blue interval panels,along_track,representative_event_context,not_proven_duration_mapping,visible
+V07,orange interval panels,along_track,representative_event_context,not_proven_duration_mapping,visible
+V08,representative graphic design posters,along_track,images_of_examples,not_count_or_frequency,visible
+V09,black and white photos of devices buildings and people,along_track,historical_context,not_count_or_frequency,visible
+V10,micro labels for designers and events,along_track,event_annotations,exact_text_pending_higher_resolution,visible_small_text

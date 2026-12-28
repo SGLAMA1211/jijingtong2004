@@ -1,0 +1,8 @@
+category_id,code,label_en,section,confidence,evidence_note
+C01,A/C,,central_radial_diagram,high,center label visible; no full semantic expansion
+C02,A1–2,,central_radial_diagram,high,code visible; exact category label unclear
+C03,A3–4,,central_radial_diagram,high,code visible; exact category label unclear
+C04,A5–6,,central_radial_diagram,high,code visible; exact category label unclear
+C05,A7–8,,central_radial_diagram,high,code visible; exact category label unclear
+C06,A1–4,Alienation avoidance,left_section_03,medium,visible heading transcription; spelling/term should be confirmed against full resolution
+C07,A5–8,Fear avoidance,left_section_03,medium,visible heading transcription; psychological construct not independently checked

@@ -1,0 +1,7 @@
+id,name_en,name_zh,location,description
+A,Evaporation,蒸发,海面,太阳能促进地表水变为水汽
+B,Condensation,凝结,大气,水汽冷却形成小水滴及云
+C,Precipitation,降水,云至地表,水以雨或雨夹雪或雪返回地表
+D,Runoff,地表径流,河流,经溪流河流回海
+E,Percolation,下渗,土壤岩层,进入地下水或回海或被植物吸收
+F,Transpiration,蒸腾,植物,根吸水后叶片释放水汽

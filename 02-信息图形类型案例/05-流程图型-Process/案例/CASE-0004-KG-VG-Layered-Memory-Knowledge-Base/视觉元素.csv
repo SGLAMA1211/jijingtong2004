@@ -1,0 +1,17 @@
+element_id,stage_id,element_name,visual_form,role,evidence_status
+V01,S01,PDF,source_icon,input_example,visible
+V02,S01,DOCX,source_icon,input_example,visible
+V03,S01,PPTX,source_icon,input_example,visible
+V04,S01,Markdown,source_icon,input_example,visible
+V05,S01,Images,source_icon,input_example,visible
+V06,S01,Web,source_icon,input_example,visible
+V07,S01,ChatGPT,source_icon,input_example,visible
+V08,S01,Obsidian,source_icon,input_example,visible
+V09,S01,Wiki,source_icon,input_example,visible
+V10,S01,Project Logs,source_icon,input_example,visible
+V11,S02,vector_cloud,blue_dot_mesh,retrieval_metaphor,visible
+V12,S03,memory_card_clusters,colored_3d_cubes,structured_memory_metaphor,visible
+V13,S04,knowledge_graph,connected_multicolor_nodes,relationship_metaphor,visible
+V14,S05,domain_insights,translucent_color_funnels,analysis_metaphor,visible
+V15,S06,agent,outlined_3d_cube_agent,action_metaphor,visible
+V16,,continuous_learning_loop,dotted_return_line,feedback_concept,visible

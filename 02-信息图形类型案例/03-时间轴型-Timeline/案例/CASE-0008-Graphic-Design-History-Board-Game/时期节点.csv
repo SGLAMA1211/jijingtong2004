@@ -1,0 +1,7 @@
+period_id,sequence,year_display,year_numeric,period_label,position,verification_status
+P01,1,1880,1880,ART & CRAFTS / ART NOUVEAU,upper_left,visible_unverified_historical_anchor
+P02,2,1903,1903,EARLY MODERN,upper_right,visible_unverified_historical_anchor
+P03,3,1919,1919,BAUHAUS,middle_right,visible_unverified_historical_anchor
+P04,4,1935,1935,MID CENTURY MODERN,middle_left,visible_unverified_historical_anchor
+P05,5,1961,1961,LATE MODERN,lower_middle,visible_unverified_historical_anchor
+P06,6,1986,1986,DIGITAL,bottom_middle,visible_unverified_historical_anchor

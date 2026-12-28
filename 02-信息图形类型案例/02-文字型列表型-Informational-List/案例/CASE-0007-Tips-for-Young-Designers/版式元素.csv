@@ -1,0 +1,7 @@
+element_id,element_name,layout_zone,visual_channel,role,evidence_status
+E01,main_title,top,serif_typography,theme_identification,visible
+E02,oversized_number_29,left_center,large_turquoise_typography,visual_anchor,visible
+E03,background_numerals,left_center,low_contrast_blue_typography,pattern_rhythm,visible
+E04,first_text_column,right_left_column,small_green_titles_white_body,items_01_to_13,visible
+E05,second_text_column,right_right_column,small_green_titles_white_body,items_14_to_29,visible
+E06,dark_navy_canvas,full_poster,background_color,contrast_and_unification,visible

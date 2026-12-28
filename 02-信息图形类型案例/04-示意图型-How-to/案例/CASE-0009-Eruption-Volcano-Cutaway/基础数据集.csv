@@ -1,0 +1,11 @@
+item_id,label_en,semantic_type,parent_id,role,location_in_image,evidence_status
+V00,Volcano,whole,,overall_structure,right,visible_structure
+V01,Magma chamber,structural_part,V00,underground_reservoir,bottom_right,visible_label
+V02,Vent,structural_part,V00,vertical_path,right_center,visible_label
+V03,Crater,structural_part,V00,summit_opening,right_upper,visible_label
+V04,Magma,material,,molten_material_inside,right_center,visible_label
+V05,Lava flow,eruption_phenomenon,,molten_surface_flow,middle_left,visible_label
+V06,Ash cloud,eruption_phenomenon,,airborne_ash_cloud,top_center,visible_label
+V07,Lava bombs,eruption_phenomenon,,airborne_rock_fragments,left_upper,visible_text
+V08,Lightning,eruption_phenomenon,,lightning_in_ash_cloud,right_upper,visible_text_and_graphic
+V09,Layered rock,structural_part,V00,cutaway_layers,right_lower,visual_observation

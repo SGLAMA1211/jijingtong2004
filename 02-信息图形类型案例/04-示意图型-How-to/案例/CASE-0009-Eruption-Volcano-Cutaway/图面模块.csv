@@ -1,0 +1,8 @@
+module_id,title,layout_region,visual_form,information_role,evidence_status
+M01,Eruption,upper_left,heading_and_explanation,topic_and_mechanism,visible
+M02,volcano_cutaway,right_large,section_illustration,internal_structure,visible
+M03,Crater/right_label,right_upper,object_label,component_location,visible
+M04,Ash cloud,top_center,object_label,eruption_phenomenon,visible
+M05,LOOK OUT!,middle_left,warning_text_and_lava_bombs,public_information,visible
+M06,DID YOU KNOW?,lower_left,fact_callout,additional_context,visible
+M07,CRACK!,right_upper,lightning_sound_callout,eruption_phenomenon,visible

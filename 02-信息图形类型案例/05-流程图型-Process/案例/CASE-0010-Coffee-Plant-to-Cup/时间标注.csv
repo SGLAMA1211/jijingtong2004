@@ -1,0 +1,10 @@
+from_step,to_step,label,min,max,unit,note
+1,2,ASAP,,,,
+2,3,IMMEDIATELY,,,,
+3,4,IMMEDIATELY,,,,
+4,5,IMMEDIATELY,,,,
+5,6,12 TO 19 HOURS,12,19,hour,
+6,7,IMMEDIATELY,,,,
+7,8,SUN DRY 4 TO 10 DAYS,4,10,day,日晒时长
+8,9,WAIT 2 WEEKS TO 6 MONTHS TO ROASTING,,,,图面所在区间与文字语义冲突
+9,10,ASAP,,,,

@@ -1,0 +1,12 @@
+module_id,heading,visual_form,layout_zone,interpretation,evidence_status
+M01,attachment theory?,text_and_annotated_image,upper_left,background_theory,heading_partially_visible
+M02,How it works and how it affects us?,small_diagrams_and_text,left_upper_middle,effects_and_mechanism,visible
+M03,Specific discription of type mode A,type_codes_and_photos,left_middle_lower,type_description,visible_with_original_spelling
+M04,How did it come into being ?,paragraphs_and_timeline,left_lower,origin_or_development,visible
+M05,Self remodeling psychological counselling,hexagon_cards,upper_middle,advice_or_counselling_theme,visible_text_partial
+M06,LET’S EXPRESS,large_typographic_title,upper_right,poster_title,visible
+M07,The relationship between attachment patterns and psychological stress,subtitle,upper_right,research_question,visible
+M08,A/C attachment ring,radial_multi_ring_diagram,central_right,type_classification_and_relations,visible
+M09,Timeline and lower bar diagram,timeline_plus_colored_vertical_bars,bottom_middle,chronology_support,year_labels_partially_readable
+M10,Recommended reading list,text_strip,bottom,reference_list,visible_heading
+M11,Small time chart,tiny_line_or_bar_charts,right_lower,supplementary_trend_visual,values_not_reliably_readable

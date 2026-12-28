@@ -1,0 +1,7 @@
+stage_id,stage_order,title_en,title_zh,group_en,description_en,visible_terms,evidence_status
+S01,1,RAW KNOWLEDGE STREAM,原材流,KNOWLEDGE INFRASTRUCTURE,All raw materials enter the local-first knowledge repository with source traceability.,"Documents; chats; projects; notes; web pages",image_transcribed
+S02,2,VECTOR RETRIEVAL,向量检索,KNOWLEDGE INFRASTRUCTURE,Content is segmented embedded and indexed for semantic and hybrid retrieval.,"Chunking; embedding; hybrid search; reranking",image_transcribed
+S03,3,MEMORY CARDS,记忆卡片,KNOWLEDGE INTELLIGENCE,Verified knowledge is compressed into reusable structured memory units.,"Concept; Fact; Insight; Decision; source; confidence; status; lifecycle",image_transcribed
+S04,4,KNOWLEDGE GRAPH,知识图谱,KNOWLEDGE INTELLIGENCE,Cards become a connected graph of entities projects capabilities and causal links.,"Entity; project; capability; causality; dependency",image_transcribed
+S05,5,INSIGHT & STRATEGY,洞察与策略,KNOWLEDGE INTELLIGENCE,Knowledge is transformed into judgments strategy recommendations and actionable plans.,"Classification; routing; analysis; decision support",image_transcribed
+S06,6,AIOS AGENT,知识操作员,AGENT,The agent calls cards graph retrieval and project memory then feeds results back into the system.,"Autonomous knowledge operator; Hello world",image_transcribed

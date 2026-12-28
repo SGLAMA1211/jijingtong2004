@@ -1,0 +1,5 @@
+record_id,year_text,location,associated_event,verification_status
+Y01,1978,bottom_timeline,,visible_unverified_association
+Y02,1986,bottom_timeline,,visible_unverified_association
+Y03,1985,bottom_timeline,,visible_unverified_association
+Y04,2011,bottom_timeline,,visible_unverified_association
