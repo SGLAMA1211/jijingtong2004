@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="2700" viewBox="0 0 1600 2700">
+<title>一口千年 · 西游记长生食谱｜纪静彤</title>
+<desc>蟠桃三等，各一千二百株。人参果一轮三十枚，其中十七枚已食，十三枚留树。落土的一枚复原后重新计入树上库存。</desc>
 <g id="paper">
 <rect x="0" y="0" width="1600" height="2700" rx="0" fill="#f5ecd8" stroke="none" stroke-width="1"/>
 <rect x="19" y="19" width="1562" height="2662" rx="6" fill="none" stroke="#c7aa77" stroke-width="2.2"/>
 <path d="M46 95H1554" fill="none" stroke="#c7aa77" stroke-width="1.4"/>
 <path d="M46 2592H1554" fill="none" stroke="#c7aa77" stroke-width="1.4"/>
-<text x="55" y="66" font-family="Noto Serif CJK SC" font-size="22" fill="#7c6a52" font-weight="400" text-anchor="start">《西游记》长生饮食图鉴</text>
-<text x="1545" y="66" font-family="Noto Serif CJK SC" font-size="22" fill="#7c6a52" font-weight="400" text-anchor="end">信息图形设计 · PROJECT 0001</text>
+<text x="55" y="66" font-family="Noto Serif CJK SC" font-size="22" fill="#66533e" font-weight="400" text-anchor="start">《西游记》长生饮食图鉴</text>
+<text x="1545" y="66" font-family="Noto Serif CJK SC" font-size="22" fill="#66533e" font-weight="400" text-anchor="end">信息图形设计   /   纪静彤</text>
 </g>
 <g id="central-illustration">
 <defs><clipPath id="scroll-window"><rect x="482" y="115" width="636" height="2454" rx="318"/></clipPath></defs>
@@ -32,28 +34,28 @@
 <text x="58" y="841" font-family="Noto Sans CJK SC" font-size="24" fill="#342a20" font-weight="400" text-anchor="start">观察长生资源的成熟周期、</text>
 <text x="58" y="877" font-family="Noto Sans CJK SC" font-size="24" fill="#342a20" font-weight="400" text-anchor="start">数量变化与取食规则。</text>
 <text x="58" y="937" font-family="Noto Serif CJK SC" font-size="24" fill="#342a20" font-weight="700" text-anchor="start">研究范围</text>
-<text x="58" y="975" font-family="Noto Sans CJK SC" font-size="22" fill="#7c6a52" font-weight="400" text-anchor="start">原著第5、24、26、79回</text>
-<text x="58" y="1006" font-family="Noto Sans CJK SC" font-size="22" fill="#7c6a52" font-weight="400" text-anchor="start">相关情节。</text>
+<text x="58" y="975" font-family="Noto Sans CJK SC" font-size="22" fill="#66533e" font-weight="400" text-anchor="start">原著第5、24、26、79回</text>
+<text x="58" y="1006" font-family="Noto Sans CJK SC" font-size="22" fill="#66533e" font-weight="400" text-anchor="start">区分原文记载与推算。</text>
 <rect x="46" y="1037" width="400" height="425" rx="12" fill="#fbf4e5" stroke="#c7aa77" stroke-width="1.4"/>
 <text x="71" y="1085" font-family="Noto Serif CJK SC" font-size="31" fill="#342a20" font-weight="700" text-anchor="start">蟠桃园 · 3600株</text>
-<text x="71" y="1122" font-family="Noto Sans CJK SC" font-size="21" fill="#7c6a52" font-weight="400" text-anchor="start">三等桃树，各1200株</text>
+<text x="71" y="1122" font-family="Noto Sans CJK SC" font-size="21" fill="#66533e" font-weight="400" text-anchor="start">三等桃树各1200株，合计3600株</text>
 <text x="72" y="1165" font-family="Noto Serif CJK SC" font-size="25" fill="#342a20" font-weight="700" text-anchor="start">三千年一熟</text>
-<text x="420" y="1165" font-family="Noto Sans CJK SC" font-size="21" fill="#7c6a52" font-weight="400" text-anchor="end">1200株</text>
+<text x="420" y="1165" font-family="Noto Sans CJK SC" font-size="21" fill="#66533e" font-weight="400" text-anchor="end">1200株</text>
 <rect x="72" y="1186" width="348" height="20" rx="4" fill="#e0cfab" stroke="none" stroke-width="1"/>
-<rect x="72" y="1186" width="116.0" height="20" rx="4" fill="#ad4d35" stroke="none" stroke-width="1"/>
+<rect x="72" y="1186" width="116.0" height="20" rx="4" fill="#995439" stroke="none" stroke-width="1"/>
 <text x="72" y="1262" font-family="Noto Serif CJK SC" font-size="25" fill="#342a20" font-weight="700" text-anchor="start">六千年一熟</text>
-<text x="420" y="1262" font-family="Noto Sans CJK SC" font-size="21" fill="#7c6a52" font-weight="400" text-anchor="end">1200株</text>
+<text x="420" y="1262" font-family="Noto Sans CJK SC" font-size="21" fill="#66533e" font-weight="400" text-anchor="end">1200株</text>
 <rect x="72" y="1283" width="348" height="20" rx="4" fill="#e0cfab" stroke="none" stroke-width="1"/>
-<rect x="72" y="1283" width="232.0" height="20" rx="4" fill="#6d8d73" stroke="none" stroke-width="1"/>
+<rect x="72" y="1283" width="232.0" height="20" rx="4" fill="#995439" stroke="none" stroke-width="1"/>
 <text x="72" y="1359" font-family="Noto Serif CJK SC" font-size="25" fill="#342a20" font-weight="700" text-anchor="start">九千年一熟</text>
-<text x="420" y="1359" font-family="Noto Sans CJK SC" font-size="21" fill="#7c6a52" font-weight="400" text-anchor="end">1200株</text>
+<text x="420" y="1359" font-family="Noto Sans CJK SC" font-size="21" fill="#66533e" font-weight="400" text-anchor="end">1200株</text>
 <rect x="72" y="1380" width="348" height="20" rx="4" fill="#e0cfab" stroke="none" stroke-width="1"/>
-<rect x="72" y="1380" width="348" height="20" rx="4" fill="#52775f" stroke="none" stroke-width="1"/>
-<text x="72" y="1435" font-family="Noto Sans CJK SC" font-size="19" fill="#7c6a52" font-weight="400" text-anchor="start">条形长度表示成熟周期。</text>
+<rect x="72" y="1380" width="348" height="20" rx="4" fill="#995439" stroke="none" stroke-width="1"/>
+<text x="72" y="1435" font-family="Noto Sans CJK SC" font-size="19" fill="#66533e" font-weight="400" text-anchor="start">条长表示成熟年数，株数另列。</text>
 <rect x="46" y="1500" width="400" height="680" rx="12" fill="#fbf4e5" stroke="#c7aa77" stroke-width="1.4"/>
 <text x="71" y="1548" font-family="Noto Serif CJK SC" font-size="31" fill="#342a20" font-weight="700" text-anchor="start">五行相畏 · 取食规则</text>
-<text x="72" y="1584" font-family="Noto Sans CJK SC" font-size="22" fill="#7c6a52" font-weight="400" text-anchor="start">仙食的获取与使用，</text>
-<text x="72" y="1615" font-family="Noto Sans CJK SC" font-size="22" fill="#7c6a52" font-weight="400" text-anchor="start">受到五行相畏的规则约束。</text>
+<text x="72" y="1584" font-family="Noto Sans CJK SC" font-size="22" fill="#66533e" font-weight="400" text-anchor="start">人参果的采摘与取食</text>
+<text x="72" y="1615" font-family="Noto Sans CJK SC" font-size="22" fill="#66533e" font-weight="400" text-anchor="start">受五行规则约束。</text>
 <circle cx="95" cy="1690" r="26" fill="#b38b42"/>
 <text x="95" y="1699" font-family="Noto Serif CJK SC" font-size="26" fill="#f5ecd8" font-weight="700" text-anchor="middle">金</text>
 <text x="143" y="1698" font-family="Noto Serif CJK SC" font-size="28" fill="#342a20" font-weight="700" text-anchor="start">遇金而落</text>
@@ -70,95 +72,90 @@
 <text x="95" y="2031" font-family="Noto Serif CJK SC" font-size="26" fill="#f5ecd8" font-weight="700" text-anchor="middle">火</text>
 <text x="143" y="2030" font-family="Noto Serif CJK SC" font-size="28" fill="#342a20" font-weight="700" text-anchor="start">遇火而焦</text>
 <path d="M72 2097H420" fill="none" stroke="#c7aa77" stroke-width="1.4"/>
-<text x="72" y="2135" font-family="Noto Sans CJK SC" font-size="20" fill="#7c6a52" font-weight="400" text-anchor="start">据原著第二十四回所述。</text>
+<text x="72" y="2135" font-family="Noto Sans CJK SC" font-size="20" fill="#66533e" font-weight="400" text-anchor="start">据原著第二十四回所述。</text>
 <rect x="46" y="2220" width="400" height="219" rx="12" fill="#fbf4e5" stroke="#c7aa77" stroke-width="1.4"/>
 <text x="72" y="2273" font-family="Noto Serif CJK SC" font-size="28" fill="#342a20" font-weight="700" text-anchor="start">阅读提示</text>
-<text x="72" y="2318" font-family="Noto Sans CJK SC" font-size="22" fill="#7c6a52" font-weight="400" text-anchor="start">图中功效与长生年限</text>
-<text x="72" y="2352" font-family="Noto Sans CJK SC" font-size="22" fill="#7c6a52" font-weight="400" text-anchor="start">均为小说设定，</text>
-<text x="72" y="2386" font-family="Noto Sans CJK SC" font-size="22" fill="#7c6a52" font-weight="400" text-anchor="start">不代表现实医学结论。</text>
+<text x="72" y="2318" font-family="Noto Sans CJK SC" font-size="22" fill="#66533e" font-weight="400" text-anchor="start">图中功效与长生年限</text>
+<text x="72" y="2352" font-family="Noto Sans CJK SC" font-size="22" fill="#66533e" font-weight="400" text-anchor="start">均为小说设定，</text>
+<text x="72" y="2386" font-family="Noto Sans CJK SC" font-size="22" fill="#66533e" font-weight="400" text-anchor="start">不代表现实医学结论。</text>
 </g>
 <g id="right-column">
 <rect x="1154" y="115" width="400" height="554" rx="12" fill="#fbf4e5" stroke="#c7aa77" stroke-width="1.4"/>
 <text x="1179" y="163" font-family="Noto Serif CJK SC" font-size="31" fill="#342a20" font-weight="700" text-anchor="start">仙食图鉴</text>
-<text x="1179" y="200" font-family="Noto Sans CJK SC" font-size="21" fill="#7c6a52" font-weight="400" text-anchor="start">六类长生饮食线索</text>
+<text x="1179" y="200" font-family="Noto Sans CJK SC" font-size="21" fill="#66533e" font-weight="400" text-anchor="start">六类长生饮食线索</text>
 <circle cx="1193" cy="256" r="14" fill="#e5d5b4" stroke="#c7aa77" stroke-width="1"/>
-<text x="1193" y="262" font-family="Noto Serif CJK SC" font-size="16" fill="#7c6a52" font-weight="400" text-anchor="middle">桃</text>
+<text x="1193" y="262" font-family="Noto Serif CJK SC" font-size="16" fill="#66533e" font-weight="400" text-anchor="middle">桃</text>
 <text x="1214" y="265" font-family="Noto Serif CJK SC" font-size="25" fill="#342a20" font-weight="700" text-anchor="start">蟠桃</text>
-<text x="1178" y="302" font-family="Noto Sans CJK SC" font-size="20" fill="#7c6a52" font-weight="400" text-anchor="start">按成熟周期</text>
-<text x="1178" y="329" font-family="Noto Sans CJK SC" font-size="20" fill="#7c6a52" font-weight="400" text-anchor="start">分为三等</text>
+<text x="1178" y="302" font-family="Noto Sans CJK SC" font-size="20" fill="#66533e" font-weight="400" text-anchor="start">按成熟周期</text>
+<text x="1178" y="329" font-family="Noto Sans CJK SC" font-size="20" fill="#66533e" font-weight="400" text-anchor="start">分为三等</text>
 <circle cx="1384" cy="256" r="14" fill="#e5d5b4" stroke="#c7aa77" stroke-width="1"/>
-<text x="1384" y="262" font-family="Noto Serif CJK SC" font-size="16" fill="#7c6a52" font-weight="400" text-anchor="middle">果</text>
+<text x="1384" y="262" font-family="Noto Serif CJK SC" font-size="16" fill="#66533e" font-weight="400" text-anchor="middle">果</text>
 <text x="1405" y="265" font-family="Noto Serif CJK SC" font-size="25" fill="#342a20" font-weight="700" text-anchor="start">人参果</text>
-<text x="1369" y="302" font-family="Noto Sans CJK SC" font-size="20" fill="#7c6a52" font-weight="400" text-anchor="start">九千年一熟</text>
+<text x="1369" y="302" font-family="Noto Sans CJK SC" font-size="20" fill="#66533e" font-weight="400" text-anchor="start">九千年一熟</text>
 <path d="M1178 361H1344" fill="none" stroke="#ded0b4" stroke-width="1"/>
 <circle cx="1193" cy="385" r="14" fill="#e5d5b4" stroke="#c7aa77" stroke-width="1"/>
-<text x="1193" y="391" font-family="Noto Serif CJK SC" font-size="16" fill="#7c6a52" font-weight="400" text-anchor="middle">枣</text>
+<text x="1193" y="391" font-family="Noto Serif CJK SC" font-size="16" fill="#66533e" font-weight="400" text-anchor="middle">枣</text>
 <text x="1214" y="394" font-family="Noto Serif CJK SC" font-size="25" fill="#342a20" font-weight="700" text-anchor="start">火枣</text>
-<text x="1178" y="431" font-family="Noto Sans CJK SC" font-size="20" fill="#7c6a52" font-weight="400" text-anchor="start">仙家赠品</text>
+<text x="1178" y="431" font-family="Noto Sans CJK SC" font-size="20" fill="#66533e" font-weight="400" text-anchor="start">仙家赠品</text>
 <path d="M1369 361H1535" fill="none" stroke="#ded0b4" stroke-width="1"/>
 <circle cx="1384" cy="385" r="14" fill="#e5d5b4" stroke="#c7aa77" stroke-width="1"/>
-<text x="1384" y="391" font-family="Noto Serif CJK SC" font-size="16" fill="#7c6a52" font-weight="400" text-anchor="middle">丹</text>
+<text x="1384" y="391" font-family="Noto Serif CJK SC" font-size="16" fill="#66533e" font-weight="400" text-anchor="middle">丹</text>
 <text x="1405" y="394" font-family="Noto Serif CJK SC" font-size="25" fill="#342a20" font-weight="700" text-anchor="start">金丹</text>
-<text x="1369" y="431" font-family="Noto Sans CJK SC" font-size="20" fill="#7c6a52" font-weight="400" text-anchor="start">炼制仙丹</text>
+<text x="1369" y="431" font-family="Noto Sans CJK SC" font-size="20" fill="#66533e" font-weight="400" text-anchor="start">炼制仙丹</text>
 <path d="M1178 490H1344" fill="none" stroke="#ded0b4" stroke-width="1"/>
 <circle cx="1193" cy="514" r="14" fill="#e5d5b4" stroke="#c7aa77" stroke-width="1"/>
-<text x="1193" y="520" font-family="Noto Serif CJK SC" font-size="16" fill="#7c6a52" font-weight="400" text-anchor="middle">酒</text>
+<text x="1193" y="520" font-family="Noto Serif CJK SC" font-size="16" fill="#66533e" font-weight="400" text-anchor="middle">酒</text>
 <text x="1214" y="523" font-family="Noto Serif CJK SC" font-size="25" fill="#342a20" font-weight="700" text-anchor="start">仙酒</text>
-<text x="1178" y="560" font-family="Noto Sans CJK SC" font-size="20" fill="#7c6a52" font-weight="400" text-anchor="start">宴饮与仙家</text>
-<text x="1178" y="587" font-family="Noto Sans CJK SC" font-size="20" fill="#7c6a52" font-weight="400" text-anchor="start">饮食</text>
+<text x="1178" y="560" font-family="Noto Sans CJK SC" font-size="20" fill="#66533e" font-weight="400" text-anchor="start">仙家宴饮用酒</text>
 <path d="M1369 490H1535" fill="none" stroke="#ded0b4" stroke-width="1"/>
 <circle cx="1384" cy="514" r="14" fill="#e5d5b4" stroke="#c7aa77" stroke-width="1"/>
-<text x="1384" y="520" font-family="Noto Serif CJK SC" font-size="16" fill="#7c6a52" font-weight="400" text-anchor="middle">传</text>
+<text x="1384" y="520" font-family="Noto Serif CJK SC" font-size="16" fill="#66533e" font-weight="400" text-anchor="middle">传</text>
 <text x="1405" y="523" font-family="Noto Serif CJK SC" font-size="25" fill="#342a20" font-weight="700" text-anchor="start">唐僧肉</text>
-<text x="1369" y="560" font-family="Noto Sans CJK SC" font-size="20" fill="#7c6a52" font-weight="400" text-anchor="start">长生传闻，</text>
-<text x="1369" y="587" font-family="Noto Sans CJK SC" font-size="20" fill="#7c6a52" font-weight="400" text-anchor="start">非同类果品</text>
+<text x="1369" y="560" font-family="Noto Sans CJK SC" font-size="20" fill="#66533e" font-weight="400" text-anchor="start">长生传闻</text>
+<text x="1369" y="587" font-family="Noto Sans CJK SC" font-size="20" fill="#66533e" font-weight="400" text-anchor="start">不计入果数</text>
 <rect x="1154" y="702" width="400" height="412" rx="12" fill="#fbf4e5" stroke="#c7aa77" stroke-width="1.4"/>
 <text x="1179" y="750" font-family="Noto Serif CJK SC" font-size="31" fill="#342a20" font-weight="700" text-anchor="start">人参果 · 九千年一轮</text>
 <text x="1179" y="789" font-family="Noto Sans CJK SC" font-size="21" fill="#342a20" font-weight="400" text-anchor="start">三千年开花 → 三千年结果</text>
 <text x="1179" y="820" font-family="Noto Sans CJK SC" font-size="21" fill="#342a20" font-weight="400" text-anchor="start">→ 再三千年方得成熟</text>
-<text x="1179" y="870" font-family="Noto Sans CJK SC" font-size="22" fill="#7c6a52" font-weight="400" text-anchor="start">闻一闻</text>
-<text x="1360" y="870" font-family="Noto Sans CJK SC" font-size="22" fill="#7c6a52" font-weight="400" text-anchor="start">吃一枚</text>
+<text x="1179" y="870" font-family="Noto Sans CJK SC" font-size="22" fill="#66533e" font-weight="400" text-anchor="start">闻一闻</text>
+<text x="1360" y="870" font-family="Noto Sans CJK SC" font-size="22" fill="#66533e" font-weight="400" text-anchor="start">吃一枚</text>
 <text x="1179" y="924" font-family="Noto Serif CJK SC" font-size="42" fill="#ad4d35" font-weight="700" text-anchor="start">360岁</text>
 <text x="1360" y="924" font-family="Noto Serif CJK SC" font-size="35" fill="#ad4d35" font-weight="700" text-anchor="start">47000年</text>
-<text x="1179" y="969" font-family="Noto Sans CJK SC" font-size="19" fill="#7c6a52" font-weight="400" text-anchor="start">以上均为原著中的神话设定</text>
+<text x="1179" y="969" font-family="Noto Sans CJK SC" font-size="19" fill="#66533e" font-weight="400" text-anchor="start">原著所述寿数，非增加的年数</text>
 <path d="M1179 991H1529" fill="none" stroke="#c7aa77" stroke-width="1.4"/>
 <text x="1179" y="1030" font-family="Noto Sans CJK SC" font-size="23" fill="#342a20" font-weight="400" text-anchor="start">三阶段合计：9000年</text>
-<text x="1179" y="1071" font-family="Noto Sans CJK SC" font-size="19" fill="#7c6a52" font-weight="400" text-anchor="start">原著另有近一万年的概称</text>
+<text x="1179" y="1071" font-family="Noto Sans CJK SC" font-size="19" fill="#66533e" font-weight="400" text-anchor="start">原著另有近一万年的概称</text>
 <rect x="1154" y="1148" width="400" height="758" rx="12" fill="#fbf4e5" stroke="#c7aa77" stroke-width="1.4"/>
 <text x="1179" y="1196" font-family="Noto Serif CJK SC" font-size="31" fill="#342a20" font-weight="700" text-anchor="start">人参果库存变化</text>
-<text x="1179" y="1233" font-family="Noto Sans CJK SC" font-size="21" fill="#7c6a52" font-weight="400" text-anchor="start">30枚初始果实 · 七阶段记录</text>
+<text x="1179" y="1233" font-family="Noto Sans CJK SC" font-size="21" fill="#66533e" font-weight="400" text-anchor="start">每条共30枚，右侧标出树上余量</text>
 <text x="1179" y="1271" font-family="Noto Sans CJK SC" font-size="21" fill="#342a20" font-weight="400" text-anchor="start">初始</text>
-<rect x="1285" y="1250" width="156" height="22" rx="3" fill="#e0cfab" stroke="none" stroke-width="1"/>
-<rect x="1285" y="1250" width="156.0" height="22" rx="3" fill="#52775f" stroke="none" stroke-width="1"/>
+<g id="stock-1"><rect x="1285" y="1250" width="156.0" height="22" fill="#52775f"/></g>
 <text x="1529" y="1272" font-family="Noto Serif CJK SC" font-size="22" fill="#342a20" font-weight="700" text-anchor="end">30枚</text>
-<text x="1179" y="1347" font-family="Noto Sans CJK SC" font-size="21" fill="#342a20" font-weight="400" text-anchor="start">首次取食</text>
-<rect x="1285" y="1326" width="156" height="22" rx="3" fill="#e0cfab" stroke="none" stroke-width="1"/>
-<rect x="1285" y="1326" width="145.6" height="22" rx="3" fill="#52775f" stroke="none" stroke-width="1"/>
+<text x="1179" y="1347" font-family="Noto Sans CJK SC" font-size="21" fill="#342a20" font-weight="400" text-anchor="start">开园分食</text>
+<g id="stock-2"><rect x="1285" y="1326" width="145.6" height="22" fill="#52775f"/><rect x="1430.6" y="1326" width="10.4" height="22" fill="#ad4d35"/></g>
 <text x="1529" y="1348" font-family="Noto Serif CJK SC" font-size="22" fill="#342a20" font-weight="700" text-anchor="end">28枚</text>
-<text x="1179" y="1423" font-family="Noto Sans CJK SC" font-size="21" fill="#342a20" font-weight="400" text-anchor="start">再次取食</text>
-<rect x="1285" y="1402" width="156" height="22" rx="3" fill="#e0cfab" stroke="none" stroke-width="1"/>
-<rect x="1285" y="1402" width="135.2" height="22" rx="3" fill="#52775f" stroke="none" stroke-width="1"/>
+<text x="1179" y="1423" font-family="Noto Sans CJK SC" font-size="21" fill="#342a20" font-weight="400" text-anchor="start">二童分食</text>
+<g id="stock-3"><rect x="1285" y="1402" width="135.2" height="22" fill="#52775f"/><rect x="1420.2" y="1402" width="20.8" height="22" fill="#ad4d35"/></g>
 <text x="1529" y="1424" font-family="Noto Serif CJK SC" font-size="22" fill="#342a20" font-weight="700" text-anchor="end">26枚</text>
-<text x="1179" y="1499" font-family="Noto Sans CJK SC" font-size="21" fill="#342a20" font-weight="400" text-anchor="start">继续取食</text>
-<rect x="1285" y="1478" width="156" height="22" rx="3" fill="#e0cfab" stroke="none" stroke-width="1"/>
-<rect x="1285" y="1478" width="130.0" height="22" rx="3" fill="#52775f" stroke="none" stroke-width="1"/>
+<text x="1179" y="1499" font-family="Noto Sans CJK SC" font-size="21" fill="#342a20" font-weight="400" text-anchor="start">一枚落土</text>
+<g id="stock-4"><rect x="1285" y="1478" width="130.0" height="22" fill="#52775f"/><rect x="1415" y="1478" width="20.8" height="22" fill="#ad4d35"/><rect x="1435.8" y="1478" width="5.2" height="22" fill="#d7a13a"/></g>
 <text x="1529" y="1500" font-family="Noto Serif CJK SC" font-size="22" fill="#342a20" font-weight="700" text-anchor="end">25枚</text>
-<text x="1179" y="1575" font-family="Noto Sans CJK SC" font-size="21" fill="#342a20" font-weight="400" text-anchor="start">救树前</text>
-<rect x="1285" y="1554" width="156" height="22" rx="3" fill="#e0cfab" stroke="none" stroke-width="1"/>
-<rect x="1285" y="1554" width="114.4" height="22" rx="3" fill="#52775f" stroke="none" stroke-width="1"/>
+<text x="1179" y="1575" font-family="Noto Sans CJK SC" font-size="21" fill="#342a20" font-weight="400" text-anchor="start">三人偷食</text>
+<g id="stock-5"><rect x="1285" y="1554" width="114.4" height="22" fill="#52775f"/><rect x="1399.4" y="1554" width="36.4" height="22" fill="#ad4d35"/><rect x="1435.8" y="1554" width="5.2" height="22" fill="#d7a13a"/></g>
 <text x="1529" y="1576" font-family="Noto Serif CJK SC" font-size="22" fill="#342a20" font-weight="700" text-anchor="end">22枚</text>
-<text x="1179" y="1651" font-family="Noto Sans CJK SC" font-size="21" fill="#342a20" font-weight="400" text-anchor="start">复原后</text>
-<rect x="1285" y="1630" width="156" height="22" rx="3" fill="#e0cfab" stroke="none" stroke-width="1"/>
-<rect x="1285" y="1630" width="119.6" height="22" rx="3" fill="#52775f" stroke="none" stroke-width="1"/>
+<text x="1179" y="1651" font-family="Noto Sans CJK SC" font-size="21" fill="#342a20" font-weight="400" text-anchor="start">甘露救树</text>
+<g id="stock-6"><rect x="1285" y="1630" width="119.6" height="22" fill="#52775f"/><rect x="1404.6" y="1630" width="36.4" height="22" fill="#ad4d35"/></g>
 <text x="1529" y="1652" font-family="Noto Serif CJK SC" font-size="22" fill="#342a20" font-weight="700" text-anchor="end">23枚</text>
 <text x="1179" y="1727" font-family="Noto Sans CJK SC" font-size="21" fill="#342a20" font-weight="400" text-anchor="start">宴会后</text>
-<rect x="1285" y="1706" width="156" height="22" rx="3" fill="#e0cfab" stroke="none" stroke-width="1"/>
-<rect x="1285" y="1706" width="67.6" height="22" rx="3" fill="#52775f" stroke="none" stroke-width="1"/>
+<g id="stock-7"><rect x="1285" y="1706" width="67.6" height="22" fill="#52775f"/><rect x="1352.6" y="1706" width="88.4" height="22" fill="#ad4d35"/></g>
 <text x="1529" y="1728" font-family="Noto Serif CJK SC" font-size="22" fill="#342a20" font-weight="700" text-anchor="end">13枚</text>
+<rect x="1180" y="1766" width="18" height="18" rx="2" fill="#52775f"/><text x="1207" y="1783" font-family="Noto Sans CJK SC" font-size="20" fill="#66533e" font-weight="400" text-anchor="start">树上</text>
+<rect x="1305" y="1766" width="18" height="18" rx="2" fill="#ad4d35"/><text x="1332" y="1783" font-family="Noto Sans CJK SC" font-size="20" fill="#66533e" font-weight="400" text-anchor="start">已食</text>
+<rect x="1430" y="1766" width="18" height="18" rx="2" fill="#d7a13a"/><text x="1457" y="1783" font-family="Noto Sans CJK SC" font-size="20" fill="#66533e" font-weight="400" text-anchor="start">暂落</text>
 <path d="M1179 1808H1529" fill="none" stroke="#c7aa77" stroke-width="1.4"/>
 <text x="1179" y="1845" font-family="Noto Serif CJK SC" font-size="24" fill="#ad4d35" font-weight="700" text-anchor="start">17枚已食</text>
 <text x="1529" y="1845" font-family="Noto Serif CJK SC" font-size="24" fill="#52775f" font-weight="700" text-anchor="end">13枚树上</text>
-<text x="1179" y="1880" font-family="Noto Sans CJK SC" font-size="17" fill="#7c6a52" font-weight="400" text-anchor="start">22枚 → 23枚：落土果实复原，非新增产量。</text>
+<text x="1179" y="1880" font-family="Noto Sans CJK SC" font-size="19" fill="#66533e" font-weight="400" text-anchor="start">22 → 23 枚，落土的一枚复原。</text>
 <rect x="1154" y="1940" width="400" height="501" rx="12" fill="#fbf4e5" stroke="#c7aa77" stroke-width="1.4"/>
 <text x="1179" y="1988" font-family="Noto Serif CJK SC" font-size="31" fill="#342a20" font-weight="700" text-anchor="start">宴会分食 · 10枚</text>
 <text x="1179" y="2050" font-family="Noto Sans CJK SC" font-size="24" fill="#342a20" font-weight="400" text-anchor="start">观音菩萨</text>
@@ -169,13 +166,14 @@
 <text x="1529" y="2182" font-family="Noto Serif CJK SC" font-size="25" fill="#ad4d35" font-weight="700" text-anchor="end">4枚</text>
 <text x="1179" y="2248" font-family="Noto Sans CJK SC" font-size="24" fill="#342a20" font-weight="400" text-anchor="start">镇元大仙</text>
 <text x="1529" y="2248" font-family="Noto Serif CJK SC" font-size="25" fill="#ad4d35" font-weight="700" text-anchor="end">1枚</text>
-<text x="1179" y="2314" font-family="Noto Sans CJK SC" font-size="24" fill="#342a20" font-weight="400" text-anchor="start">本观众仙</text>
+<text x="1179" y="2314" font-family="Noto Sans CJK SC" font-size="24" fill="#342a20" font-weight="400" text-anchor="start">本观众仙共分</text>
 <text x="1529" y="2314" font-family="Noto Serif CJK SC" font-size="25" fill="#ad4d35" font-weight="700" text-anchor="end">1枚</text>
 <path d="M1179 2351H1529" fill="none" stroke="#c7aa77" stroke-width="1.4"/>
-<text x="1179" y="2392" font-family="Noto Sans CJK SC" font-size="20" fill="#7c6a52" font-weight="400" text-anchor="start">分配合计：1+3+4+1+1=10枚</text>
+<text x="1179" y="2392" font-family="Noto Sans CJK SC" font-size="20" fill="#66533e" font-weight="400" text-anchor="start">1 + 3 + 4 + 1 + 1 = 10 枚，计入已食</text>
 </g>
 <g id="footer">
-<text x="55" y="2630" font-family="Noto Serif CJK SC" font-size="21" fill="#7c6a52" font-weight="400" text-anchor="start">资料范围：《西游记》第5、24、26、79回相关情节；数字按原文与派生计算区分标注。</text>
+<text x="55" y="2630" font-family="Noto Serif CJK SC" font-size="21" fill="#66533e" font-weight="400" text-anchor="start">来源｜《西游记》第5、24、26、79回（维基文库百回本）</text>
 <text x="1545" y="2661" font-family="Noto Serif CJK SC" font-size="21" fill="#ad4d35" font-weight="400" text-anchor="end">一口仙食，千年故事</text>
+<text x="55" y="2661" font-family="Noto Sans CJK SC" font-size="20" fill="#66533e" font-weight="400" text-anchor="start">口径｜库存由原著事件推算，宴会10枚已计入17枚。传闻不计入统计，未做全书普查。</text>
 </g>
 </svg>
